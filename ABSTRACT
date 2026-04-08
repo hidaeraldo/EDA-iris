@@ -1,0 +1,18 @@
+## Summary & Key Insights
+
+### Abstract
+This exploratory data analysis (EDA) of the Iris dataset summarizes the dataset’s
+quality and the relationships between its core measurements in a way that’s useful
+before building a classification model. The work combines univariate views
+(distributions and skewness), bivariate comparisons across species, and a quick
+multivariate check via correlation.
+
+Overall, the dataset is very clean: there are no missing values and only a small
+number of outliers, mostly in sepal width and largely within the Setosa class.
+Petal measurements stand out as the most informative variables for separating
+species, while sepal features overlap more. The strongest relationship appears
+between petal length and petal width (\(r \approx 0.96\)), which is helpful to keep
+in mind during feature selection (the two variables carry similar information).
+Across all four numeric features the distributions are roughly symmetric, and the
+combined results point to a simple feature-importance ordering for classification:
+petal length and petal width first, followed by sepal length, then sepal width.
